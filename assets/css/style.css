@@ -1,0 +1,100 @@
+body {
+    background-color: darkseagreen;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: #495057;
+}
+
+/* Loader Styles */
+.loader-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.6);
+    z-index: 9999;
+    display: none;
+    align-items: center;
+    justify-content: center;
+}
+.spinner-border {
+    width: 3.5rem;
+    height: 3.5rem;
+}
+
+
+.form-card {
+    border-radius: 15px;
+}
+.btn-custom {
+    background: linear-gradient(135deg, #ff416c 0%, #ff4b2b 100%);
+    border: none;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+    transition: all 0.3s ease;
+}
+.btn-custom:hover {
+    opacity: 0.9;
+    transform: translateY(-1px);
+}
+.btn-warning-custom {
+    background-color: #f39c12;
+    border: none;
+    font-weight: 600;
+}
+
+
+.display-heading {
+    font-weight: 700;
+    color: #2c3e50;
+}
+.album-card {
+    background: linear-gradient(135deg, #ff416c 0%, #ff4b2b 100%);
+    border: none;
+    border-radius: 15px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.album-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 24px rgba(255, 65, 108, 0.3);
+}
+
+
+.image-container {
+    height: 180px;
+    background-color: #ffffff;
+    border-radius: 10px;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.product-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.card-title-text {
+    height: 48px;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    display: -webkit-box;
+    /* -webkit-line-clamp: 2; */
+    -webkit-box-orient: vertical;
+}
+
+
+.highlight {
+    animation: flashHighlight 2s ease-out;
+}
+@keyframes flashHighlight {
+    0% {
+        box-shadow: 0 0 30px #ffffff;
+        transform: scale(1.03);
+    }
+    100% {
+        box-shadow: none;
+        transform: scale(1);
+    }
+}
